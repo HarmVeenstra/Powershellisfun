@@ -171,3 +171,8 @@ Repository with the scripts that I have used in my blogs on [PowerShellisfun.com
 [Windows Autopilot Report](https://powershellisfun.com/2023/10/19/intune-autopilot-report-using-microsoft-graph/)
 
 [Windows Update all Hyper-V VMs](https://powershellisfun.com/2024/04/04/installing-windows-updates-on-all-your-hyper-v-lab-vms-using-powershell-and-pswindowsupdate/)
+
+## Related tools
+
+For protecting sample scripts you ship to learners or customers, see [PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) ([Gallery module](https://www.powershellgallery.com/packages/PowerShellProObfuscator)).
+
